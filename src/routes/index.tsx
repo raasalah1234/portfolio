@@ -1,23 +1,36 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Navbar } from "@/components/portfolio/Navbar";
+import { Hero, About, Skills, Services, Projects, Education } from "@/components/portfolio/Sections";
+import { Contact, Footer } from "@/components/portfolio/Contact";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Rahma S. — Front-End Developer | Responsive Websites" },
+      { name: "description", content: "Front-End Developer building responsive, modern and user-friendly websites with HTML5, CSS3, JavaScript and Bootstrap." },
+      { property: "og:title", content: "Rahma S. — Front-End Developer" },
+      { property: "og:description", content: "Turning ideas into beautiful digital experiences. Responsive websites, landing pages and UI development." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <>
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Skills />
+        <Services />
+        <Projects />
+        <Education />
+        <Contact />
+      </main>
+      <Footer />
+    </>
   );
 }

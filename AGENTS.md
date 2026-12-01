@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio
+- Editable content (contact links, projects) lives in src/data/portfolio.ts; empty URLs render as "Soon"/placeholder states so unfinished work is never presented as live.
+- Contact form has no email backend: it validates, then says plainly the message was not sent and offers a mailto link. Never fake a success state.
