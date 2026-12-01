@@ -55,3 +55,51 @@ export const projects: Project[] = [
     githubUrl: "",
   },
 ];
+
+// ---------- Presentations ----------
+// PLACEHOLDER cards: replace title, description and image with your real slide decks.
+export type Presentation = {
+  title: string;
+  category: string;
+  description: string;
+  /** Cover/slide image URL. Leave empty to show the placeholder. */
+  image: string;
+  /** Link to view the deck (Google Slides, PDF, etc.). Leave empty → "Soon". */
+  viewUrl: string;
+};
+
+export const presentationServices = [
+  { title: "Professional Presentations", description: "Polished PowerPoint decks with clear structure and consistent styling." },
+  { title: "Educational Presentations", description: "Lesson slides that break topics into easy, visual steps." },
+  { title: "Business Presentations", description: "Pitch, report and proposal slides that keep the message focused." },
+  { title: "Creative Slide Design", description: "Organized, eye-catching layouts, icons and color systems." },
+];
+
+export const presentations: Presentation[] = [
+  { title: "Presentation title", category: "Educational", description: "Add a short description of this deck.", image: "", viewUrl: "" },
+  { title: "Presentation title", category: "Business", description: "Add a short description of this deck.", image: "", viewUrl: "" },
+  { title: "Presentation title", category: "Creative", description: "Add a short description of this deck.", image: "", viewUrl: "" },
+];
+
+// ---------- Teaching ----------
+export const teachingTopics = [
+  { title: "HTML Basics", description: "Page structure, tags and semantic markup." },
+  { title: "CSS Fundamentals", description: "Selectors, colors, layout, Flexbox and responsive basics." },
+  { title: "JavaScript Basics", description: "Variables, functions, events and simple interactivity." },
+  { title: "Beginner-Friendly Explanations", description: "Concepts explained step by step, without jargon." },
+];
+
+// PLACEHOLDER cards: replace with your real tutorials or materials.
+export type TeachingMaterial = {
+  title: string;
+  topic: string;
+  description: string;
+  image: string;
+  url: string;
+};
+
+export const teachingMaterials: TeachingMaterial[] = [
+  { title: "Material title", topic: "HTML", description: "Add a short description of this tutorial or material.", image: "", url: "" },
+  { title: "Material title", topic: "CSS", description: "Add a short description of this tutorial or material.", image: "", url: "" },
+  { title: "Material title", topic: "JavaScript", description: "Add a short description of this tutorial or material.", image: "", url: "" },
+];

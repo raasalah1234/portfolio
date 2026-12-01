@@ -135,7 +135,7 @@ export function Projects() {
   return (
     <section id="projects" className="bg-secondary/50 py-24">
       <div className="mx-auto max-w-6xl px-5">
-        <SectionHeading eyebrow="Selected work" title="My Projects" subtitle="Project previews — screenshots and links will be added as each project goes live." />
+        <SectionHeading eyebrow="Selected work" title="Web Projects" subtitle="Project previews — screenshots and links will be added as each project goes live." />
         <div className="grid gap-8 md:grid-cols-2">
           {projects.map((p, i) => (
             <Reveal key={p.title} delay={i * 100}>
