@@ -2,7 +2,7 @@ import {
   Code2, Palette, Braces, LayoutGrid, Smartphone, MonitorSmartphone, Rocket, PenTool, Wrench,
   Settings2, FileCode2, GraduationCap, ExternalLink, Github, ImageIcon, Sparkles, ArrowRight,
 } from "lucide-react";
-import heroAsset from "@/assets/hero-workspace.png.asset.json";
+import heroAsset from "@/assets/hero-hijab-developer.png.asset.json";
 import { projects, profile } from "@/data/portfolio";
 import { Reveal, SectionHeading } from "./Reveal";
 
@@ -33,9 +33,9 @@ export function Hero() {
           <div className="absolute -inset-6 rounded-[3rem] bg-gradient-primary opacity-20 blur-3xl" aria-hidden />
           <img
             src={heroAsset.url}
-            alt="Illustration of a developer workspace with a laptop showing code"
-            width={1254}
-            height={1254}
+            alt="3D illustration of a young Muslim front-end developer wearing a lavender hijab, working at a laptop in a modern workspace"
+            width={1024}
+            height={1024}
             fetchPriority="high"
             className="relative w-full animate-float rounded-[2.5rem] border border-border bg-card shadow-elegant"
           />
